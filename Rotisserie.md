@@ -6,9 +6,9 @@ All you need in order to use Rotisserie is the [Rotisserie viewer.html page](htt
 
 To add URLs, just update the list of Pages, which look like this...
 
-`    // Just add URLs here
+    // Just add URLs here
     var pages = [
         new Page('http://YourTfsCruiserUrl/'),
         new Page('http://YourBlogAddress/'),
         new Page('http://emergencykitten.com/')
-    ];`
+    ];
