@@ -5,4 +5,4 @@ TFS Cruiser has a couple of areas that you can use independently:
 * [Quotes](https://github.com/Steve-Fenton/TfsCruiser/wiki/Quotes) random quote display (can be used with Rotisserie for a constant cycle of random quotes along with other information)
 
 
-[[Notes for installers]]
+[[Notes on certain exceptions raised]]
